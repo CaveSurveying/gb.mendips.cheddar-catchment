@@ -145,7 +145,107 @@
         "Charterhouse": "Charterhouse Cave",
         "BoxCave": "Box Cave"
       },
-      "lede": "Every survey in the Cave Registry Data Archive&rsquo;s CheddarCatchment dataset, together in 3D, and the bigger caves each with a page of their own. A copy of the <a href=\"https://www.cave-registry.org.uk/svn/CheddarCatchment/\">SVN repository</a>, which is where the surveys are developed."
+      "lede": "Every survey in the Cave Registry Data Archive&rsquo;s CheddarCatchment dataset, together in 3D, and the bigger caves each with a page of their own. A copy of the <a href=\"https://www.cave-registry.org.uk/svn/CheddarCatchment/\">SVN repository</a>, which is where the surveys are developed.",
+      "media": [
+        {
+          "kind": "photo",
+          "at": "Reservoir",
+          "file": "media/entrance-reservoir-hole.jpg",
+          "title": "Reservoir Hole entrance",
+          "caption": "Photo: Mikey Waterworth, CC BY-SA, from Subterra (subterra.world)"
+        },
+        {
+          "kind": "photo",
+          "at": "Wigmore",
+          "file": "media/entrance-wigmore-swallet.jpg",
+          "title": "Wigmore Swallet entrance",
+          "caption": "Photo: Mikey Waterworth, CC BY-SA, from Subterra (subterra.world)"
+        },
+        {
+          "kind": "photo",
+          "at": "Charterhouse",
+          "file": "media/entrance-charterhouse-cave.jpg",
+          "title": "Charterhouse Cave entrance",
+          "caption": "Photo: Mikey Waterworth, CC BY-SA, from Subterra (subterra.world)"
+        },
+        {
+          "kind": "photo",
+          "at": "Tynings Barrow",
+          "file": "media/entrance-tyning-s-barrows-swallet.jpg",
+          "title": "Tyning's Barrows Swallet entrance",
+          "caption": "Photo: Mikey Waterworth, CC BY-NC, from Subterra (subterra.world)"
+        },
+        {
+          "kind": "photo",
+          "at": "Attborough",
+          "file": "media/entrance-attborough-swallet.jpg",
+          "title": "Attborough Swallet entrance",
+          "caption": "Photo: Mikey Waterworth, CC BY-SA, from Subterra (subterra.world)"
+        },
+        {
+          "kind": "photo",
+          "at": "GB",
+          "file": "media/entrance-g-b-cave.jpg",
+          "title": "G.B. Cave entrance",
+          "caption": "Photo: Mikey Waterworth, CC BY-SA, from Subterra (subterra.world)"
+        },
+        {
+          "kind": "photo",
+          "at": "Rhino Rift",
+          "file": "media/entrance-rhino-rift.jpg",
+          "title": "Rhino Rift entrance",
+          "caption": "Photo: Mikey Waterworth, CC BY-SA, from Subterra (subterra.world)"
+        },
+        {
+          "kind": "photo",
+          "at": "Waterwheel",
+          "file": "media/entrance-waterwheel-swallet.jpg",
+          "title": "Waterwheel Swallet entrance",
+          "caption": "Photo: Mikey Waterworth, CC BY-SA, from Subterra (subterra.world)"
+        },
+        {
+          "kind": "photo",
+          "at": "Upper Flood Swallet",
+          "file": "media/entrance-upper-flood-swallet.jpg",
+          "title": "Upper Flood Swallet entrance",
+          "caption": "Photo: Mikey Waterworth, CC BY-SA, from Subterra (subterra.world)"
+        },
+        {
+          "kind": "photo",
+          "at": "Longwood",
+          "file": "media/entrance-longwood-swallet.jpg",
+          "title": "Longwood Swallet entrance",
+          "caption": "Photo: Mikey Waterworth, CC BY-SA, from Subterra (subterra.world)"
+        },
+        {
+          "kind": "photo",
+          "at": "BH Entrance",
+          "file": "media/entrance-bone-hole.jpg",
+          "title": "BH Entrance",
+          "caption": "Photo: Mikey Waterworth, CC BY-SA, from Subterra (subterra.world)"
+        },
+        {
+          "kind": "photo",
+          "at": "Longwood Valley Sink",
+          "file": "media/entrance-longwood-valley-sink.jpg",
+          "title": "Longwood Valley Sink entrance",
+          "caption": "Photo: Mikey Waterworth, CC BY-SA, from Subterra (subterra.world)"
+        },
+        {
+          "kind": "photo",
+          "at": "Goughs",
+          "file": "media/entrance-gough-s-cave.jpg",
+          "title": "Gough's Cave entrance",
+          "caption": "Photo: Mikey Waterworth, CC BY-SA, from Subterra (subterra.world)"
+        },
+        {
+          "kind": "photo",
+          "at": "Grebe Swallet",
+          "file": "media/entrance-grebe-swallet-mine.jpg",
+          "title": "Grebe Swallet Mine entrance",
+          "caption": "Photo: Mikey Waterworth, CC BY-SA, from Subterra (subterra.world)"
+        }
+      ]
     },
     {
       "id": "upper-flood",
@@ -176,7 +276,16 @@
         "Carrot"
       ],
       "path": "upper-flood/3d",
-      "page": "upper-flood"
+      "page": "upper-flood",
+      "media": [
+        {
+          "kind": "photo",
+          "at": "Upper Flood Entrance",
+          "file": "media/entrance-upper-flood-swallet.jpg",
+          "title": "Upper Flood Entrance",
+          "caption": "Photo: Mikey Waterworth, CC BY-SA, from Subterra (subterra.world)"
+        }
+      ]
     },
     {
       "id": "goughs",
@@ -199,7 +308,16 @@
         "label": "the Mendip Cave Registry and Archive"
       },
       "path": "goughs/3d",
-      "page": "goughs"
+      "page": "goughs",
+      "media": [
+        {
+          "kind": "photo",
+          "at": "Gough's Cave Entrance",
+          "file": "media/entrance-gough-s-cave.jpg",
+          "title": "Gough's Cave Entrance",
+          "caption": "Photo: Mikey Waterworth, CC BY-SA, from Subterra (subterra.world)"
+        }
+      ]
     },
     {
       "id": "gb",
@@ -251,7 +369,16 @@
         "^GB\\.Crickmay\\.gb\\.g\\.": "Gorge"
       },
       "path": "gb/3d",
-      "page": "gb"
+      "page": "gb",
+      "media": [
+        {
+          "kind": "photo",
+          "at": "GB Entrance",
+          "file": "media/entrance-g-b-cave.jpg",
+          "title": "GB Entrance",
+          "caption": "Photo: Mikey Waterworth, CC BY-SA, from Subterra (subterra.world)"
+        }
+      ]
     },
     {
       "id": "reservoir",
@@ -271,7 +398,16 @@
         "label": "the Mendip Cave Registry and Archive"
       },
       "path": "reservoir/3d",
-      "page": "reservoir"
+      "page": "reservoir",
+      "media": [
+        {
+          "kind": "photo",
+          "at": "Reservoir Entrance",
+          "file": "media/entrance-reservoir-hole.jpg",
+          "title": "Reservoir Entrance",
+          "caption": "Photo: Mikey Waterworth, CC BY-SA, from Subterra (subterra.world)"
+        }
+      ]
     },
     {
       "id": "longwood-valley-sink",
@@ -293,7 +429,16 @@
         "url": "https://www.mcra.org.uk/registry/sitedetails.php?id=180",
         "label": "the Mendip Cave Registry and Archive"
       },
-      "page": "longwood-valley-sink"
+      "page": "longwood-valley-sink",
+      "media": [
+        {
+          "kind": "photo",
+          "at": "Longwood Valley Sink Entrance",
+          "file": "media/entrance-longwood-valley-sink.jpg",
+          "title": "Longwood Valley Sink Entrance",
+          "caption": "Photo: Mikey Waterworth, CC BY-SA, from Subterra (subterra.world)"
+        }
+      ]
     },
     {
       "id": "longwood",
@@ -315,7 +460,16 @@
       },
       "walls": null,
       "_comment": "No walls: its drawing is one scrap over the whole cave, on a few long legs, and Therion's walls from it come out as sheets across the hill.",
-      "page": "longwood"
+      "page": "longwood",
+      "media": [
+        {
+          "kind": "photo",
+          "at": "Longwood Entrance",
+          "file": "media/entrance-longwood-swallet.jpg",
+          "title": "Longwood Entrance",
+          "caption": "Photo: Mikey Waterworth, CC BY-SA, from Subterra (subterra.world)"
+        }
+      ]
     },
     {
       "id": "wigmore",
@@ -335,7 +489,16 @@
         "url": "https://www.mcra.org.uk/registry/sitedetails.php?id=324",
         "label": "the Mendip Cave Registry and Archive"
       },
-      "page": "wigmore"
+      "page": "wigmore",
+      "media": [
+        {
+          "kind": "photo",
+          "at": "Wigmore Entrance",
+          "file": "media/entrance-wigmore-swallet.jpg",
+          "title": "Wigmore Entrance",
+          "caption": "Photo: Mikey Waterworth, CC BY-SA, from Subterra (subterra.world)"
+        }
+      ]
     },
     {
       "id": "bone-hole",
@@ -355,7 +518,16 @@
         "url": "https://www.mcra.org.uk/registry/sitedetails.php?id=727",
         "label": "the Mendip Cave Registry and Archive"
       },
-      "page": "bone-hole"
+      "page": "bone-hole",
+      "media": [
+        {
+          "kind": "photo",
+          "at": "BH Entrance",
+          "file": "media/entrance-bone-hole.jpg",
+          "title": "BH Entrance",
+          "caption": "Photo: Mikey Waterworth, CC BY-SA, from Subterra (subterra.world)"
+        }
+      ]
     },
     {
       "id": "grebe",
@@ -379,7 +551,16 @@
         "url": "https://www.mcra.org.uk/registry/sitedetails.php?id=144",
         "label": "the Mendip Cave Registry and Archive"
       },
-      "page": "grebe"
+      "page": "grebe",
+      "media": [
+        {
+          "kind": "photo",
+          "at": "Grebe Entrance",
+          "file": "media/entrance-grebe-swallet-mine.jpg",
+          "title": "Grebe Entrance",
+          "caption": "Photo: Mikey Waterworth, CC BY-SA, from Subterra (subterra.world)"
+        }
+      ]
     },
     {
       "id": "charterhouse",
@@ -399,7 +580,16 @@
         "label": "the Mendip Cave Registry and Archive"
       },
       "path": "charterhouse/3d",
-      "page": "charterhouse"
+      "page": "charterhouse",
+      "media": [
+        {
+          "kind": "photo",
+          "at": "Charterhouse Entrance",
+          "file": "media/entrance-charterhouse-cave.jpg",
+          "title": "Charterhouse Entrance",
+          "caption": "Photo: Mikey Waterworth, CC BY-SA, from Subterra (subterra.world)"
+        }
+      ]
     }
   ]
 }
