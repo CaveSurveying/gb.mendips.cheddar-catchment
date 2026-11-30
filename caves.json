@@ -205,6 +205,13 @@
         },
         {
           "kind": "photo",
+          "at": "Stainsby's Shaft",
+          "file": "media/entrance-stainsbys-shaft.jpg",
+          "title": "Stainsby's Shaft entrance",
+          "caption": "Photo: Michael Waterworth, CC BY-SA, from Subterra (subterra.world)"
+        },
+        {
+          "kind": "photo",
           "at": "Upper Flood Swallet",
           "file": "media/entrance-upper-flood-swallet.jpg",
           "title": "Upper Flood Swallet entrance",
