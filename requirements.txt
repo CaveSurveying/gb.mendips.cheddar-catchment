@@ -1,3 +1,3 @@
 # cave-viewer builds the 3D view (python -m caveviewer build caves.json --out site/).
-# Pinned to a release.
-cave-viewer @ git+https://github.com/CaveSurveying/cave-viewer@v0.8.3
+# Pinned to a release: v0.8.4's commit (its tag to follow; then @v0.8.4).
+cave-viewer @ git+https://github.com/CaveSurveying/cave-viewer@35dbd48d36c52e80f58544c3e58ee14a823d9f29
