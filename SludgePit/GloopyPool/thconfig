@@ -1,0 +1,50 @@
+encoding  utf-8
+source GloopyPool.th
+# Change name to the main therion file
+
+
+#Surveys to output
+#-----------------
+
+export map -proj plan -layout local -o Output/GloopyPoolP.pdf
+#Produces plan of cave, on a single sheet
+
+export map -proj extended -layout local -o Output/GloopyPoolEe.pdf
+
+export map -proj [elevation 0] -layout local -o Output/GloopyPoolE0.pdf
+
+export model -fmt survex -o Output/GloopyPoolth.3d
+#Survex file showing centre line only
+
+export model -o Output/GloopyPool.lox
+#3d therion model to be viewed in the therion viewer
+
+export map -proj plan -o Output/GloopyPool_Walls.3d
+#Survex file showing walls only
+
+layout local
+  color map-fg scrap
+  #color map-fg altitude
+  #color map-bg [75 75 75] # lightgrey
+  #legend on
+  #scale 1 70
+  #base-scale 1 500
+  #map-comment "Copyright 2016 Dodgy Caving Expedition"
+  north grid
+  grid bottom
+  grid-size 10 10 10 m
+  #grid-coords all
+  #rotate 45
+  #map-header 0 0 sw
+endlayout
+
+layout debug
+  debug on
+  color map-fg scrap
+  color map-bg [75 75 75] # lightgrey
+  scale 1 50
+  base-scale 1 30
+endlayout
+
+
+input ../../common_layout.th

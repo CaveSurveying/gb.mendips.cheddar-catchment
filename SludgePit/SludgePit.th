@@ -1,0 +1,62 @@
+encoding  utf-8
+survey SludgePit
+
+input Sludge_Entrance/Sludge_Entrance.th
+input BoulderChamber/BoulderChamber.th
+input BoulderChamberDig/BoulderChamberDig.th
+input BackPassageDig/BackPassageDig.th
+input GloopyPool/GloopyPool.th
+#OBSELETE input MainRift/MainRift.th
+input ShaleSeries/ShaleSeries.th
+input MainRift2/MainRift2.th
+input Aragonite/Aragonite.th
+input Maze/Maze.th
+input Skeleton/Skeleton.th
+
+join BouldersSP1@BoulderChamber MainSP1@Sludge_Entrance
+join BackPassageDigSP1@BackPassageDig MainSP2@Sludge_Entrance
+join MainSP1@MainRift2 EntranceSP2@Sludge_Entrance
+join MainSP1@Sludge_Entrance GloopyPoolSP1@GloopyPool 
+#join MainSP2@MainRift2 MainSP5@ShaleSeries
+#join MainSP1@Maze MainSP4@ShaleSeries
+#join MainSP1@Maze MainSP5@ShaleSeries
+join MainSP2@Maze MainSP4@ShaleSeries
+#join UpperSP1@Maze MainSP4@ShaleSeries
+##join MainSP2@ShaleSeries MainSP3@MainRift2
+join MainSP2@Maze MainSP1@Skeleton
+##join MainSP1@MainRift MainSP1@Sludge_Entrance
+join AragoniteSP7@Aragonite MainSP1@Sludge_Entrance
+##join BouldersSP1@MainRift MainSP1@Sludge_Entrance
+
+map SludgePitM -title "Sludge Pit"
+  EntranceMP@Sludge_Entrance
+  BoulderChamberMP@BoulderChamber
+  StrikeMP@Sludge_Entrance
+  BoulderChamberDigMP@BoulderChamberDig
+  BackPassageDigM@BackPassageDig
+  GloopyPoolM@GloopyPool
+  AragoniteMP@Aragonite
+  MazeMP@Maze
+  MainRift2MP@MainRift2
+  #OBSELETE MainRiftMP@MainRift
+  ShaleSeriesMP@ShaleSeries
+  SkeletonMP@Skeleton
+endmap
+
+centreline
+  equate 0@BoulderChamber 0@Sludge_Entrance
+  equate 11@BoulderChamberDig 0@Sludge_Entrance
+  equate 1.12@BackPassageDig 11@Sludge_Entrance
+  equate 1.14@GloopyPool 18@Sludge_Entrance
+  #OBSELETE equate 0@MainRift 0@Sludge_Entrance
+  equate 0@MainRift2 0@Sludge_Entrance
+  equate 0@Aragonite 22@MainRift2
+  equate 52@Aragonite 3@Sludge_Entrance
+  equate 0@ShaleSeries 0@Sludge_Entrance
+  equate 0@Maze 37@ShaleSeries
+  equate 13@Maze 35@ShaleSeries
+  equate 0@Skeleton 15@Maze
+endcentreline
+
+endsurvey
+

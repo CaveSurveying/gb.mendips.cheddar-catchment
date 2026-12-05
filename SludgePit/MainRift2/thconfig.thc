@@ -1,0 +1,42 @@
+encoding  utf-8
+source MainRift2.th
+export model -fmt survex -o output/MainRift2Th.3d
+export model -fmt loch -o output/MainRift2.lox
+
+export map -proj plan -fmt xvi -o output/MainRift2P.xvi
+export map -proj plan -layout local -o output/MainRift2P.pdf
+
+export map -proj extended -fmt xvi -o output/MainRift2Ee.xvi
+export map -proj extended -layout debug -o output/MainRift2Ee.pdf
+
+#select MainRift2MP@MainRift2
+layout local
+  color map-fg scrap
+  #color map-bg [75 75 75] # lightgrey
+  #legend on
+  #scale 1 50
+  #base-scale 1 500
+  #map-comment "Copyright 2016 Dodgy Caving Expedition"
+  north grid
+  grid bottom
+  grid-size 10 10 10 m
+  #grid-coords all
+  #rotate 45
+  #map-header 0 0 sw
+endlayout
+
+layout debug
+  debug on
+  color map-fg scrap
+  color map-bg [75 75 75] # lightgrey
+  #legend on
+  scale 1 50
+  #base-scale 1 500
+  #map-comment "Copyright 2016 Dodgy Caving Expedition"
+  north grid
+  grid bottom
+  grid-size 10 10 10 m
+  #grid-coords all
+  #rotate 45
+  #map-header 0 0 sw
+endlayout

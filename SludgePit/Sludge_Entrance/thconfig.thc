@@ -1,0 +1,46 @@
+encoding  utf-8
+source Sludge_Entrance.th
+export model -fmt survex -o output/Sludge_EntranceTh.3d
+export model -fmt loch -o output/Sludge_Entrance.lox
+export model -fmt kml -o output/Sludge_Entrance.kml
+
+export map -proj plan -fmt xvi -o output/Sludge_EntranceP.xvi
+select Sludge_Entrance
+export map -proj plan -layout local -o output/Sludge_EntranceP.pdf
+export map -proj plan -fmt kml -o output/Sludge_EntranceP.kml
+
+export map -proj extended -fmt xvi -o output/Sludge_EntranceEe.xvi
+export map -proj extended -layout debug -o output/Sludge_EntranceEe.pdf
+
+#select Sludge_EntranceMP@Sludge_Entrance
+layout local
+  color map-fg scrap
+  #color map-fg altitude
+  #color map-bg [75 75 75] # lightgrey
+  #legend on
+  #scale 1 50
+  #base-scale 1 500
+  #map-comment "Copyright 2016 Dodgy Caving Expedition"
+  north grid
+  grid bottom
+  grid-size 10 10 10 m
+  #grid-coords all
+  #rotate 45
+  #map-header 0 0 sw
+endlayout
+
+layout debug
+  debug on
+  color map-fg scrap
+  color map-bg [75 75 75] # lightgrey
+  #legend on
+  scale 1 50
+  #base-scale 1 500
+  #map-comment "Copyright 2016 Dodgy Caving Expedition"
+  north grid
+  grid bottom
+  grid-size 10 10 10 m
+  #grid-coords all
+  #rotate 45
+  #map-header 0 0 sw
+endlayout

@@ -1,0 +1,34 @@
+encoding  utf-8
+source SludgePit.th
+export model -fmt survex -o output/SludgePit.3d
+export model -o output/SludgePit.lox
+export model -fmt kml -o output/SludgePit.kml
+
+select SludgePitM@SludgePit
+export map -proj plan -layout local -o output/SludgePitP.pdf
+export map -proj plan -fmt kml -o output/SludgePit_map.kml
+
+
+layout local
+  #color map-fg scrap
+  color map-fg altitude
+  #color map-bg [75 75 75] # lightgrey
+  #legend on
+  #scale 1 70
+  #base-scale 1 500
+  #map-comment "Copyright 2016 Dodgy Caving Expedition"
+  north grid
+  grid bottom
+  grid-size 10 10 10 m
+  #grid-coords all
+  #rotate 45
+  map-header 20 0 sw
+endlayout
+
+layout debug
+  debug on
+  color map-fg scrap
+  color map-bg [75 75 75] # lightgrey
+  scale 1 50
+  base-scale 1 30
+endlayout

@@ -1,0 +1,11 @@
+encoding  utf-8
+##XTHERION## xth_me_area_adjust -390.17 -168.57 2341.05 1011.4
+##XTHERION## xth_me_area_zoom_to 50
+##XTHERION## xth_me_image_insert {808.079269138 1 1.0} {236.645260495 1.0} PocketTopo/GloopyPool_e.xvi 0 {}
+
+
+scrap GloopyPoolSE1 -projection [extended] -scale [0 0 787.4 787.4  0 0 10 10 m]
+
+endscrap
+
+

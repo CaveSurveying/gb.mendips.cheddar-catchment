@@ -422,7 +422,9 @@
     {
       "id": "longwood-valley-sink",
       "name": "Longwood Valley Sink",
-      "features": {"directions": false},
+      "features": {
+        "directions": false
+      },
       "path": "longwood-valley-sink/3d",
       "survey": {
         "dir": "LongwoodValleySink",
@@ -508,6 +510,30 @@
           "caption": "Photo: Mikey Waterworth, CC BY-SA, from Subterra (subterra.world)"
         }
       ]
+    },
+    {
+      "id": "sludge-pit",
+      "name": "Sludge Pit Hole",
+      "path": "sludge-pit/3d",
+      "survey": {
+        "dir": "SludgePit",
+        "source": "SludgePit.th"
+      },
+      "area": "Priddy (Wookey Hole catchment)",
+      "credit": "Sludge Pit Hole survey from the Cave Registry Data Archive's <a href=\"https://www.cave-registry.org.uk/svn/WookeyCatchment/SludgePit/\">WookeyCatchment</a> dataset",
+      "data": {
+        "url": "https://www.cave-registry.org.uk/svn/WookeyCatchment/SludgePit/",
+        "label": "the Cave Registry Data Archive (SVN, WookeyCatchment)"
+      },
+      "access": {
+        "url": "https://www.cscc.org.uk/",
+        "label": "the Council of Southern Caving Clubs (its Access Guide has a page for Sludge Pit Hole)"
+      },
+      "registry": {
+        "url": "https://www.mcra.org.uk/registry/registrysearch.php",
+        "label": "the Mendip Cave Registry and Archive"
+      },
+      "page": "sludge-pit"
     },
     {
       "id": "bone-hole",
