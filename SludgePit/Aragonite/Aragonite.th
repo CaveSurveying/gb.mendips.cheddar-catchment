@@ -3,24 +3,8 @@ encoding  utf-8
 
 survey Aragonite -title "Sludge Pit Aragonite Rift"
 
-input AragoniteP.th2
+# input AragoniteP.th2   (not in the archive: the rift is shown by its centreline only)
 
-map AragoniteMP
-  AragoniteSP0
-    break
-  AragoniteSP6
-    break
-  AragoniteSP1
-  AragoniteSP2
-  AragoniteSP4
-    break
-  AragoniteSP3
-  AragoniteSP5
-    break
-  AragoniteSP7
-    break
-  AragoniteSP8  
-endmap
 
   centerline
     date 2016.11.18 

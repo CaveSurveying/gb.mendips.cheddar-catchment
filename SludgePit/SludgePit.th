@@ -25,7 +25,7 @@ join MainSP2@Maze MainSP4@ShaleSeries
 ##join MainSP2@ShaleSeries MainSP3@MainRift2
 join MainSP2@Maze MainSP1@Skeleton
 ##join MainSP1@MainRift MainSP1@Sludge_Entrance
-join AragoniteSP7@Aragonite MainSP1@Sludge_Entrance
+#join AragoniteSP7@Aragonite MainSP1@Sludge_Entrance   (Aragonite has no drawing in the archive)
 ##join BouldersSP1@MainRift MainSP1@Sludge_Entrance
 
 map SludgePitM -title "Sludge Pit"
@@ -35,7 +35,7 @@ map SludgePitM -title "Sludge Pit"
   BoulderChamberDigMP@BoulderChamberDig
   BackPassageDigM@BackPassageDig
   GloopyPoolM@GloopyPool
-  AragoniteMP@Aragonite
+  #AragoniteMP@Aragonite   (no drawing in the archive)
   MazeMP@Maze
   MainRift2MP@MainRift2
   #OBSELETE MainRiftMP@MainRift
