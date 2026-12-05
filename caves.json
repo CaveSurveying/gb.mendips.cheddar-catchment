@@ -533,7 +533,13 @@
         "url": "https://www.mcra.org.uk/registry/registrysearch.php",
         "label": "the Mendip Cave Registry and Archive"
       },
-      "page": "sludge-pit"
+      "page": "sludge-pit",
+      "terrain": {
+        "type": "copernicus",
+        "margin": 250,
+        "cache": null,
+        "_comment": "for now: the Environment Agency's LiDAR service was refusing requests (HTTP 429) when this was added; back to the defaults' ea once it isn't"
+      }
     },
     {
       "id": "bone-hole",
